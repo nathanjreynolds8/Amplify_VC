@@ -1,0 +1,13 @@
+flask
+flask-cors
+python-docx
+python-dotenv
+openai
+PyMuPDF
+requests
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
+httplib2
+requests-oauthlib
